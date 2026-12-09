@@ -1,8 +1,9 @@
 {
   "id": "heygen",
+  "name": "HeyGen",
   "enabledByDefault": true,
-  "providerAuthEnvVars": {
-    "heygen": ["HEYGEN_API_KEY"]
+  "setup": {
+    "providers": [{ "id": "heygen", "envVars": ["HEYGEN_API_KEY"] }]
   },
   "providerAuthChoices": [
     {
