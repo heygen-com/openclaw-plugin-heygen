@@ -1,5 +1,8 @@
 {
   "id": "heygen",
+  "homepage": "https://www.heygen.com",
+  "privacyPolicyUrl": "https://www.heygen.com/privacy",
+  "termsOfServiceUrl": "https://www.heygen.com/terms",
   "enabledByDefault": true,
   "providerAuthEnvVars": {
     "heygen": ["HEYGEN_API_KEY"]
